@@ -74,7 +74,8 @@ Currently, I'm strengthening my Python programming skills and expanding my cyber
 ## 📂 Featured Repositories
 
 - [Practical Labs](https://github.com/justhilary0103/practical-labs) – Academic practical exercises, laboratory documentation, reports, and technical learning records.
-- [Web Design]
+- [Web Design](https://github.com/justhilary0103/web-design-technology)
+- [MAILGuard]()
 
 ## 🌱 Currently Learning in this Semester
 
