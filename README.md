@@ -34,7 +34,7 @@ Currently, I'm strengthening my Python programming skills and expanding my cyber
 
 ## 🛠️ Tools & Technologies
 
-**🔐 Cybersecurity & Malware Analysis**
+**🔐 Malware Analysis**
 - PEStudio
 - Detect It Easy (DIE)
 - BinText
@@ -43,19 +43,24 @@ Currently, I'm strengthening my Python programming skills and expanding my cyber
 - ProcessExplorer
 - Regshot
 - Ghidra
-- John the Ripper
-- CrypTool 2
-- Mailvelope
 
-🛡️ Security Testing Environments
+**⚔️ Penetration Testing & Security Assessment**
+- John the Ripper
+- Metasploit Framework (msfconsole)
+- Nmap
+
+**🛡️ Security Testing Environments**
 - Damn Vulnerable Web Application (DVWA)
 - Metasploitable 2
 - Kali Linux
 
+**🔑 Cryptography & Email Security**
+- CrypTool 2
+- Mailvelope
+
 **🌐 Networking & Systems**
 - Cisco Packet Tracer
 - Wireshark
-- Nmap
 - TCP/IP
 - SSH
 - Telnet
@@ -70,12 +75,11 @@ Currently, I'm strengthening my Python programming skills and expanding my cyber
 - Bootstrap
 - MySQL
   
-
 ## 📂 Featured Repositories
 
 - [Practical Labs](https://github.com/justhilary0103/practical-labs) – Academic practical exercises, laboratory documentation, reports, and technical learning records.
-- [Web Design](https://github.com/justhilary0103/web-design-technology)
-- [MAILGuard]()
+- [Web Design](https://github.com/justhilary0103/web-design-technology) - Academic web design exercises and projects involving HTML, CSS, Bootstrap, and front-end development.
+- [MAILGuard](https://github.com/justhilary0103/final-year-project) - Final Year Project: A web-based email security analyzer designed to assess suspicious emails and generate risk scores with corresponding risk-level classifications.
 
 ## 🌱 Currently Learning in this Semester
 
@@ -84,7 +88,6 @@ Currently, I'm strengthening my Python programming skills and expanding my cyber
 - Computer Network Security
 
 ---
-
 
 Thanks for visiting my profile! 😊 👋
 
